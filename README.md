@@ -19,4 +19,4 @@ Everything documented here, every line of code, every troubleshooting step, ever
 ## The Mission
 The goal of this repo isn't to show off perfect code. It's to document the **struggle**. The 3 hours spent debugging a memory leak or a routing issue teaches more than 3 seconds of AI-generated code ever will. 
 
-*“The struggle is the training.”*
+*“The struggle is the actual learning.”*
