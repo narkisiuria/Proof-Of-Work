@@ -133,7 +133,7 @@ www-data@lab-pg-debian10-icmp-248-087:/var/www/html/mon/assets/data/usrimg$
 Analyze:
 
 - We see `/usr/bin/pkexec` has the 's' bit set and we can use a known public exploit to gain root with ease.
-- But first ws have to know its version in order to know if its indeed vuln or not:
+- But first we have to know pkexec's version in order to know if its indeed vulnerable or not:
 
 ```text
 /usr/bin/pkexec --version
@@ -147,7 +147,7 @@ pkexec version 0.105
 
 Analyze:
 
-- Huge win: vuln version is running
+- That is it: vuln version is running
 - Now we just have to get the custom exploit's binary to this box shell -> run it -> root:
 
 On kali we start a python http server hosting the exploit folder:
