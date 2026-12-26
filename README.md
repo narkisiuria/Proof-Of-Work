@@ -1,4 +1,3 @@
-
 # Proof-Of-Work
 
 Welcome to my No-AI Zone. 
@@ -8,7 +7,7 @@ In a world where AI can write code, solve basic CTFs, and spit out answers in se
 ## The Rule
 **If AI wrote it, or if AI gave me the direct answer, it does NOT go in this repository.** 
 
-Everything documented here, every line of code, every troubleshooting step, every CTF exploit—was figured out manually using official documentation, source code reading, StackOverflow, and my own brain. 
+Everything documented here, every line of code, every troubleshooting step, every CTF exploit was figured out manually using official documentation, source code reading, StackOverflow, and my own brain. 
 
 ## Repository Structure
 
@@ -18,5 +17,3 @@ Everything documented here, every line of code, every troubleshooting step, ever
 
 ## The Mission
 The goal of this repo isn't to show off perfect code. It's to document the **struggle**. The 3 hours spent debugging a memory leak or a routing issue teaches more than 3 seconds of AI-generated code ever will. 
-
-*“The struggle is the actual learning.”*
