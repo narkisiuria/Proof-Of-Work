@@ -1,6 +1,6 @@
 # Proof-Of-Work
 
-Welcome to my No-AI Zone. 
+Welcome to POW:
 
 In a world where AI can write code, solve basic CTFs, and spit out answers in seconds, the ability to actually *engineer* and *troubleshoot* is becoming a lost art. This repository is my personal commitment to maintaining that art.
 
