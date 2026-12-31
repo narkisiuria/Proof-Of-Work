@@ -44,6 +44,7 @@ grep -anP '[^\x09\x0A\x0D\x20-\x7E]' ~/.zsh_history
 # -> (no output, clean)
 
 # 4. Open a new terminal / exec zsh -> warning gone
+// terminal should open with no zsh corruption error on top
 ```
 
 ## What I Learned
